@@ -1,0 +1,8 @@
+{
+  "name": "GMC Universal",
+  "description": "Global Music Channel - The premier platform for Angolan music, podcasts, and AI-powered studio tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
